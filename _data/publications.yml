@@ -7,7 +7,7 @@
   image: /assets/papers/2612_38661.png
   selected: 1
   feature_image: /assets/papers/robo-pi-feature.png
-  feature_contain: true
+  feature_position: left top
   label: 🔥 Newest
   links:
     pdf: https://arxiv.org/pdf/2612.38661
@@ -54,7 +54,8 @@
   selected: 2
   label: NeurIPS 2026
   feature_image: /assets/papers/thinkmorph-ssl-feature.png
-  feature_contain: true
+  feature_position: center
+  feature_zoom: 1.14
   links:
     pdf: https://arxiv.org/pdf/2611.32183
     project: https://thinkmorph.github.io/ssl/

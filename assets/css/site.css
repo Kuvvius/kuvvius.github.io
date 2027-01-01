@@ -205,10 +205,8 @@ details > summary::-webkit-details-marker { display: none; }
   transition: border-color .2s, transform .2s;
 }
 .feature-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-.feature-media { position: relative; background: #fff; }
+.feature-media { position: relative; overflow: hidden; background: #fff; }
 .feature-media img { width: 100%; height: 200px; object-fit: cover; object-position: top; }
-.feature-media.feature-contain { padding-top: 54px; }
-.feature-media.feature-contain img { object-fit: contain; object-position: center; }
 .feature-label {
   position: absolute;
   top: 16px;
