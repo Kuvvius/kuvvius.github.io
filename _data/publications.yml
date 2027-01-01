@@ -52,6 +52,7 @@
   - NeurIPS 2026
   image: /assets/papers/2611_32183.png
   selected: 2
+  label: NeurIPS 2026
   feature_image: /assets/papers/thinkmorph-ssl-feature.png
   feature_contain: true
   links:
@@ -75,6 +76,7 @@
   - Preprint
   image: /assets/humanclaw_teaser.jpg
   selected: 3
+  label: Agentic Robotics
   feature_image: /assets/humanclaw_teaser.jpg
   feature_position: center 27%
   tldr: An evaluation framework where an off-the-shelf VLM drives a full 3D human body by issuing atomic skill commands, so its decisions are tested with real physical consequences.
