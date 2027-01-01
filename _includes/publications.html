@@ -5,7 +5,7 @@
   <div class="featured">
     {% for pub in selected %}
     <article class="feature-card">
-      <div class="feature-media">
+      <div class="feature-media{% if pub.feature_contain %} feature-contain{% endif %}">
         <img src="{{ pub.feature_image | default: pub.image | relative_url }}" alt="{{ pub.title | split: ':' | first }}" loading="lazy"{% if pub.feature_position %} style="object-position: {{ pub.feature_position }}"{% endif %}>
         {% if pub.label %}<span class="feature-label">{{ pub.label }}</span>{% endif %}
       </div>

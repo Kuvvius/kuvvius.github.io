@@ -1,14 +1,82 @@
+- title: What Makes a Good Harness for Robot-Use Agents?
+  url: https://arxiv.org/abs/2612.38661
+  topic: Agentic Robotics
+  authors: Hengyi Liu*, Jiawei Gu*, Linjie Li*, Benlin Liu*, Kangrui Wang*, Yiming Liu, Xiang Fan, Manling Li, Ranjay Krishna
+  badges:
+  - Preprint
+  image: /assets/papers/2612_38661.png
+  selected: 1
+  feature_image: /assets/papers/robo-pi-feature.png
+  feature_contain: true
+  label: 🔥 Newest
+  links:
+    pdf: https://arxiv.org/pdf/2612.38661
+    project: https://henryliu0405.github.io/robo-pi/
+    code: https://github.com/henryliu0405/robo-pi
+- title: 'Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning'
+  url: https://arxiv.org/abs/2612.27115
+  topic: Multimodal Reasoning
+  authors: Xinkun Wang*, Linjie Li*, Jiawei Gu*, Ranjay Krishna
+  badges:
+  - Preprint
+  image: /assets/papers/2612_27115.png
+  links:
+    pdf: https://arxiv.org/pdf/2612.27115
+    project: https://thinkmorph.github.io/miha/
+    code: https://github.com/ThinkMorph/miha
+- title: What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models
+  url: https://arxiv.org/abs/2612.23105
+  topic: Agentic Robotics
+  authors: Shuai Liu, Jiawei Gu, Li Siyao, Lingdong Kong, Jingkang Yang, Ziwei Liu
+  badges:
+  - Preprint
+  image: /assets/papers/2612_23105.png
+  links:
+    pdf: https://arxiv.org/pdf/2612.23105
+    project: https://choiszt.github.io/context-for-vla
+    code: https://github.com/choiszt/context-for-vla
+- title: How Native Are Native Vision-Language Models?
+  url: https://arxiv.org/abs/2612.15118
+  topic: Multimodal Reasoning
+  authors: Yiming Liu, Linjie Li, Jiawei Gu, Shuai Liu, Yuhui Zhang, Qixin Xu, Serena Yeung-Levy, Ranjay Krishna
+  badges:
+  - Preprint
+  image: /assets/papers/2612_15118.png
+  links:
+    pdf: https://arxiv.org/pdf/2612.15118
+- title: 'ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks'
+  url: https://arxiv.org/abs/2611.32183
+  topic: Multimodal Reasoning
+  authors: Jiawei Gu*, Linjie Li*, Yiming Liu*, Yunzhuo Hao*, Huichen Wang*, Guanzheng Chen*, Zhichao Peng, Luxin Xu, Xinyu Zhang, Li Luo, Disen Lan, Zican Hu, Mingyang Song, David Valente, Alex Jinpeng Wang, Yafu Li, Ganqu Cui, Zhengyuan Yang, Qizhe Xie, Yejin Choi, Ranjay Krishna, Yu Cheng
+  badges:
+  - NeurIPS 2026
+  image: /assets/papers/2611_32183.png
+  selected: 2
+  feature_image: /assets/papers/thinkmorph-ssl-feature.png
+  feature_contain: true
+  links:
+    pdf: https://arxiv.org/pdf/2611.32183
+    project: https://thinkmorph.github.io/ssl/
+    code: https://github.com/ThinkMorph/ThinkMorph-SSL
+- title: Bridging Interleaved Multi-Modal Reasoning as a Unified Decision Process
+  url: https://arxiv.org/abs/2607.03748
+  authors: Zican Hu*, Xuyang Hu*, Yiming Liu, Zuwei Long, Wei Liu, Yunzhuo Hao, Jiawei Gu, Linjie Li, Yu Cheng, Zhenhong Sun, Weibo Gu, Xing Sun, Zhi Wang
+  badges:
+  - Preprint
+  image: /assets/papers/2607_03748.png
+  links:
+    pdf: https://arxiv.org/pdf/2607.03748
 - title: 'HumanCLAW: Can Vision-Language Models Act Through a Body?'
   url: https://arxiv.org/abs/2607.27180
+  topic: Agentic Robotics
   authors: Li Siyao*, Jiawei Gu*, Shuai Liu, Kairui Hu, Zekun Li, Linjie Li, Chengcheng Tang, Po-Chen Wu, Ivan Shugurov, Lingni Ma, Michael Zollhoefer, Sizhe An, Abhay Mittal, Amy Zhao, Ranjay Krishna, Manling Li, Ziwei Liu, Chuan Guo
   authors_tail: 4
   badges:
   - Preprint
   image: /assets/humanclaw_teaser.jpg
-  selected: 1
+  selected: 3
   feature_image: /assets/humanclaw_teaser.jpg
   feature_position: center 27%
-  label: 🔥 Newest
   tldr: An evaluation framework where an off-the-shelf VLM drives a full 3D human body by issuing atomic skill commands, so its decisions are tested with real physical consequences.
   links:
     pdf: https://arxiv.org/pdf/2607.27180
@@ -16,12 +84,13 @@
     code: https://github.com/Human-CLAW/HumanCLAW
 - title: 'ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning'
   url: https://arxiv.org/abs/2510.27492
+  topic: Multimodal Reasoning
   authors: Jiawei Gu*, Yunzhuo Hao*, Huichen Will Wang*, Linjie Li*, Michael Qizhe Shieh, Yejin Choi, Ranjay Krishna, Yu Cheng
   authors_full: true
   badges:
   - ICLR 2026
   image: /assets/interleaved_design.png
-  selected: 2
+  selected: 4
   feature_image: /assets/thinkmorph.jpg
   label: ICLR 2026
   tldr: ThinkMorph enables true multimodal chain-of-thought reasoning where text and vision complement each other, achieving emergent intelligence and strong generalization with just 24K training samples.
@@ -31,12 +100,13 @@
     code: https://github.com/ThinkMorph/ThinkMorph
 - title: 'Can MLLMs Reason in Multimodality? EMMA: An Enhanced MultiModal ReAsoning Benchmark'
   url: https://www.arxiv.org/abs/2501.05444
+  topic: Multimodal Reasoning
   authors: Yunzhuo Hao*, Jiawei Gu*, Huichen Will Wang*, Linjie Li*, Zhengyuan Yang, Lijuan Wang, Yu Cheng
   badges:
   - ICML 2025
   - Oral
   image: /assets/emma_motivation.png
-  selected: 3
+  selected: 5
   feature_image: /assets/emma.png
   label: ICML 2025 Oral
   tldr: We contribute EMMA (Enhanced MultiModal reAsoning), a benchmark targeting organic multimodal reasoning across mathematics, physics, chemistry, and coding. SOTA models struggle big time.
@@ -45,15 +115,17 @@
     project: https://emma-benchmark.github.io/
     code: https://github.com/EMMA-Bench/EMMA
     slides: https://icml.cc/media/icml-2025/Slides/43702_JWS4hmd.pdf
+    talk: https://event.baai.ac.cn/live/928
 - title: Speculative Reward Model Boosts Decision Making Ability of LLMs Cost-Effectively
   url: https://arxiv.org/abs/2506.00396
+  topic: Scaling
   authors: Jiawei Gu, Shangsong Liang
   badges:
   - ACL 2025
   - Oral
   - Best Paper HM
   image: /assets/srm_method.png
-  selected: 4
+  selected: 6
   feature_image: /assets/srm_award.jpg
   label: ACL 2025 Oral + 🏆 Best Paper Honorable Mention
   tldr: We propose Speculative Reward Models that dramatically improve LLM decision-making efficiency while maintaining high accuracy.
@@ -63,17 +135,19 @@
     slides: https://docs.google.com/presentation/d/1R079wHrpwQR06vRbW-SlCptUBgx5LqXO/edit?slide=id.p1#slide=id.p1
 - title: 'CMR Scaling Law: Predicting Critical Mixture Ratios for Continual Pre-training of Language Models'
   url: https://aclanthology.org/2024.emnlp-main.903/
+  topic: Scaling
   authors: Jiawei Gu, Zacc Yang, Chuanghao Ding, Rui Zhao, Fei Tan
   badges:
   - EMNLP 2024
   image: /assets/cmr_method.png
-  selected: 6
+  selected: 8
   feature_image: /assets/cmr_method.png
   label: EMNLP 2024
   tldr: We propose CMR Scaling Law to predict critical mixture ratios for continual pre-training, enabling efficient domain adaptation while preventing catastrophic forgetting.
   links:
     pdf: https://aclanthology.org/2024.emnlp-main.903/
     slides: https://docs.google.com/presentation/d/1O1PSqvXQAtykU5w2hUVnANbk1UdwkahSPOCiomXBEc0/edit?pli=1&slide=id.p1#slide=id.p1
+    talk: https://drive.google.com/file/d/1XkOUCJcO5Uq2TYD3fE3mKEBGN_qcosYm/view?usp=sharing
 - title: 'Toward Structured Knowledge Reasoning: Contrastive Retrieval-Augmented Generation on Experience'
   url: https://arxiv.org/abs/2506.00842
   authors: Jiawei Gu, Ziting Xian, Yuanzhen Xie, Ye Liu, Enjie Liu, Ruichao Zhong, Mochi Gao, Yunzhi Tan, Bo Hu, Zang Li
@@ -89,7 +163,7 @@
   badges:
   - The Innovation
   image: /assets/how_to_judge.png
-  selected: 5
+  selected: 7
   feature_image: /assets/how_to_judge_feature.jpg
   tldr: 'A comprehensive survey of using LLMs as evaluators: how to build reliable LLM judges, how to evaluate them, and where they are applied.'
   links:
@@ -98,6 +172,7 @@
     talk: https://event.baai.ac.cn/activities/878
 - title: 'AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning'
   url: https://arxiv.org/abs/2601.18631
+  topic: Multimodal Reasoning
   authors: Mingyang Song*, Haoyu Sun*, Jiawei Gu*, Linjie Li*, Luxin Xu, Ranjay Krishna, Yu Cheng
   badges:
   - ICLR 2026
@@ -105,9 +180,10 @@
   links:
     pdf: https://arxiv.org/pdf/2601.18631
     project: https://adareasoner.github.io/
-    code: https://adareasoner.github.io/
+    code: https://github.com/ssmisya/AdaReasoner
 - title: 'Unfolding Spatial Cognition: Evaluating Multimodal Models on Visual Simulations'
   url: https://arxiv.org/abs/2506.04633
+  topic: Multimodal Reasoning
   authors: Linjie Li, Mahtab Bigverdi, Jiawei Gu, Zixian Ma, Yinuo Yang, Ziang Li, Yejin Choi, Ranjay Krishna
   badges:
   - ICLR 2026
@@ -125,6 +201,7 @@
     pdf: https://aclanthology.org/2025.acl-long.755.pdf
 - title: 'Scaling Reasoning, Losing Control: Evaluating Instruction Following in Large Reasoning Models'
   url: https://arxiv.org/abs/2505.14810
+  topic: Scaling
   authors: Tingchen Fu, Jiawei Gu, Yafu Li, Xiaoye Qu, Yu Cheng
   badges:
   - ACL 2026
@@ -134,6 +211,7 @@
     code: https://github.com/TingchenFu/MathIF
 - title: 'Gym-V: A Unified Vision Environment System for Agentic Vision Research'
   url: https://arxiv.org/abs/2603.15432
+  topic: Multimodal Reasoning
   authors: Fanqing Meng*, Lingxiao Du*, Jiawei Gu*, Jiaqi Liao, Linjie Li, Zijian Wu, Xiangyan Liu, Ziqi Zhao, Mengkang Hu, Zichen Liu, Jiaheng Zhang, Michael Qizhe Shieh
   badges:
   - Preprint
@@ -152,11 +230,20 @@
     project: https://claw-mark.com/
     code: https://github.com/evolvent-ai/ClawMark
 - title: 'FullFront: Benchmarking MLLMs Across the Full Front-End Engineering Workflow'
-  url: https://arxiv.org/abs/2505.17399
+  url: https://aclanthology.org/2026.emnlp-main.1358/
   authors: Haoyu Sun, Huichen Will Wang, Jiawei Gu, Linjie Li, Yu Cheng
   badges:
-  - Preprint
+  - EMNLP 2026
   image: /assets/fullfront_motivation.png
   links:
-    pdf: https://arxiv.org/pdf/2505.17399
+    pdf: https://aclanthology.org/2026.emnlp-main.1358.pdf
     code: https://github.com/Mikivishy/FullFront
+- title: 'OpenThinkIMG: Learning to Think with Images via Visual Tool Reinforcement Learning'
+  url: https://arxiv.org/abs/2505.08617
+  authors: Zhaochen Su, Linjie Li, Mingyang Song, Yunzhuo Hao, Zhengyuan Yang, Jun Zhang, Guanjie Chen, Jiawei Gu, Juntao Li, Xiaoye Qu, Yu Cheng
+  badges:
+  - Preprint
+  image: /assets/papers/2505_08617.png
+  links:
+    pdf: https://arxiv.org/pdf/2505.08617
+    code: https://github.com/zhaochen0110/OpenThinkIMG
