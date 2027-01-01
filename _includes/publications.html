@@ -5,8 +5,8 @@
   <div class="featured">
     {% for pub in selected %}
     <article class="feature-card">
-      <div class="feature-media">
-        <img src="{{ pub.feature_image | default: pub.image | relative_url }}" alt="{{ pub.title | split: ':' | first }}" loading="lazy"{% if pub.feature_position %} style="object-position: {{ pub.feature_position }};{% if pub.feature_zoom %} transform: scale({{ pub.feature_zoom }});{% endif %}"{% endif %}>
+      <div class="feature-media{% if pub.feature_trim %} feature-trim{% endif %}">
+        <img src="{{ pub.feature_image | default: pub.image | relative_url }}" alt="{{ pub.title | split: ':' | first }}" loading="lazy"{% if pub.feature_position %} style="object-position: {{ pub.feature_position }};"{% endif %}>
         {% if pub.label %}<span class="feature-label">{{ pub.label }}</span>{% endif %}
       </div>
       <div class="feature-body">

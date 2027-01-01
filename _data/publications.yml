@@ -54,8 +54,8 @@
   selected: 2
   label: NeurIPS 2026
   feature_image: /assets/papers/thinkmorph-ssl-feature.png
-  feature_position: center
-  feature_zoom: 1.14
+  feature_position: left top
+  feature_trim: true
   links:
     pdf: https://arxiv.org/pdf/2611.32183
     project: https://thinkmorph.github.io/ssl/
